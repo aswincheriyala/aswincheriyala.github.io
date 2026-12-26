@@ -1,0 +1,20 @@
+{
+  "developer": {
+    "name": "Aswin Cheriyala",
+    "tagline": "Mobile apps crafted with care for Android & iOS",
+    "githubUrl": "https://github.com/aswincheriyala"
+  },
+  "apps": [
+    {
+      "id": "chit-note",
+      "name": "Chit Note: Budget & UPI Notes",
+      "packageId": "com.aswin.moneytracker",
+      "category": "Finance & Productivity",
+      "platform": "Android · iOS",
+      "accent": "#8B5CF6",
+      "description": "Organize bills, split budgets, pay directly via UPI, and capture colorful rich notes with optional cloud sync.",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.aswin.moneytracker",
+      "privacyUrl": "./privacy/chit-note.html"
+    }
+  ]
+}
